@@ -88,6 +88,7 @@ Official starting points from `vercel-labs`.
 - [Build an incident response sre agent with eve](https://vercel.com/kb/guide/eve-incident-sre-agent) — Official guide to deploy Slack SRE agent for production incident investigation.
 - [Give your eve agent an email inbox with Resend](https://vercel.com/kb/guide/eve-agent-with-resend) — Connect Chat SDK + Resend for durable email inboxes and threaded replies.
 - [Self-host eve](https://eve.dev/docs/guides/deployment/self-hosting) — Run eve as a Node service with your own workflow storage and sandbox backend.
+- [Connect Vercel eve to WhatsApp, Instagram, LinkedIn, and Messenger with Spaces](https://www.spacesos.com/agents/vercel-eve) — Setup guide for connecting eve agents to messaging channels over Spaces' hosted remote MCP server.
 
 ## Articles & Coverage
 
